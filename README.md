@@ -1,6 +1,8 @@
 # Sum up 29 November's world news in one image
 
-[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/th2109252-coder/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/th2109252-coder/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 Entry for the make.fun bounty
 [Sum up 29 November's world news in one image](https://make.fun/bounty/news-image-20261129):
@@ -37,13 +39,6 @@ Run it locally:
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
-
-## Note for submission
-
-Before entering this repository on GitHub, add the two repository badges
-to this README with the real owner and repository name, as
-`https://make.fun/badge/news-image-20261129/<owner>/<repo>/rank.svg` and
-`.../reward.svg`, each linking to the bounty page.
 
 ## License
 
